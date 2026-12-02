@@ -10,3 +10,6 @@ statsmodels
 matplotlib
 jupyter
 ipykernel
+# session 7 (regression discontinuity)
+rdrobust
+rddensity

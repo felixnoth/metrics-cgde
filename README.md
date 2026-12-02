@@ -23,11 +23,13 @@ on GitHub before running anything yourself.
 | `session-05-fixed-effects/` (5b) | Choosing fixed effects (`choosing_fixed_effects.ipynb`): the saturation ladder from pooled to firm + region×year FE with the share of regressor variation each set leaves, the cost side (attenuation from measurement error grows as signal is absorbed; a FE set that removes no confounder is pure cost), FE at the level of the treatment (a regional program absorbed by region×year FE, and the near-miss), singletons, and Khwaja–Mian firm FE vs. industry–location–size (ILS) cells (Degryse et al.) in a simulated bank–firm credit-supply design. |
 | `session-05-fixed-effects/` (5c) | The bootstrap and the wild bootstrap (`wild_bootstrap.ipynb`): bootstrap SE of a sample mean against the formula; residual vs. pairs vs. wild bootstrap SEs for OLS with heteroskedasticity at n = 30 against the true sampling SD; rejection rates of a 5% test (conventional, HC1, HC3, pairs and wild bootstrap SEs, wild bootstrap-t with restricted residuals); delta method vs. percentile interval for a ratio of coefficients. |
 | `session-06-iv/` | Instrumental variables: Wald, covariance ratio and 2SLS by hand; a weak-instrument Monte Carlo (bias toward OLS, t-based coverage vs. the Anderson–Rubin confidence set, constructed by test inversion — bounded when the instrument is strong, the whole line when it is not); many weak instruments (and why the joint first-stage F is not the diagnostic); LATE with compliers, always- and never-takers; a judge-leniency simulation with a leave-one-out instrument, judge-clustered inference, and a monotonicity violation. |
+| `session-07-rdd/` | Regression discontinuity: sharp RDD by hand (binned plot, centered regression); how a wrong functional form manufactures a jump; local linear regression, kernels and the bias–variance trade-off in the bandwidth, `rdrobust`; coverage of the conventional vs. the robust bias-corrected interval; density, covariate-balance and placebo-cutoff checks in a clean design and under sorting, and the donut; fuzzy RDD as IV at the cutoff; why not to cluster on a discrete running variable (Kolesár–Rothe). Needs `rdrobust` and `rddensity`. |
 
 Sessions 1–3 accompany lecture AE1.1 (Regression Review I and II), session 4
 accompanies AE1.2 (Causality and Potential Outcomes I), session 5 (three notebooks) accompanies
 AE1.3 (Fixed Effects and Standard Errors), session 6 accompanies AE1.4
-(Instrumental Variables I and II). More sessions are
+(Instrumental Variables I and II), session 7 accompanies AE2.1 (Regression
+Discontinuity I and II). More sessions are
 added over the term.
 
 ## Readings
